@@ -281,6 +281,7 @@ PRODUCT_PACKAGES += \
     libGPreqcancel \
     libGPreqcancel_svc \
     libQSEEComAPI \
+    libQTEEConnector_listener \
     libQTEEConnector_vendor \
     libQnnHtpAltPrepStub \
     libadsp_default_listener \
